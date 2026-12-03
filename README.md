@@ -6,7 +6,7 @@
 
 <a href="https://linkedin.com/in/niyongaboemmanuel"><img src="assets/btn-linkedin.svg" height="44" alt="Connect on LinkedIn" /></a>
 &nbsp;
-<a href="mailto:eniyongabo@rwandafda.gov.rw"><img src="assets/btn-email.svg" height="44" alt="Email me" /></a>
+<a href="mailto:emmanuelniyongabo44@gmail.com"><img src="assets/btn-email.svg" height="44" alt="Email me" /></a>
 &nbsp;
 <a href="https://github.com/niyongaboemmy?tab=repositories"><img src="assets/btn-repos.svg" height="44" alt="Browse my repos" /></a>
 
@@ -69,5 +69,5 @@
 <br/>
 
 <div align="center">
-<a href="mailto:eniyongabo@rwandafda.gov.rw"><img src="assets/footer.svg" width="100%" alt="Let's build something. Email eniyongabo@rwandafda.gov.rw" /></a>
+<a href="mailto:emmanuelniyongabo44@gmail.com"><img src="assets/footer.svg" width="100%" alt="Let's build something. Email emmanuelniyongabo44@gmail.com /></a>
 </div>
