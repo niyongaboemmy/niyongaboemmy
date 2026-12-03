@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 240" width="300" height="240" role="img" aria-label="NGA Desktop: One Windows and macOS app hosting NGA MIS, Task Mentor, Tendo and Tupo.">
+<defs>
+<linearGradient id="t" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f7fe8"/><stop offset="1" stop-color="#8a5cf0"/></linearGradient>
+<filter id="bl" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="34"/></filter>
+<clipPath id="c"><rect width="300" height="240" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+<rect width="300" height="240" fill="#0e1424"/>
+<circle cx="270" cy="20" r="80" fill="#2f7fe8" filter="url(#bl)" opacity=".4"><animate attributeName="opacity" values=".25;.55;.25" dur="5s" repeatCount="indefinite"/></circle>
+</g>
+<rect x=".5" y=".5" width="299" height="239" rx="20" fill="none" stroke="#ffffff" stroke-opacity=".14"/>
+<rect x="22" y="22" width="48" height="48" rx="14" fill="url(#t)"/>
+<g transform="translate(33 33) scale(1.0833)" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></g>
+<text x="22" y="104" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="700" font-size="20" fill="#f2f6ff">NGA Desktop</text>
+<text font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14.500" fill="#a9b4c8"><tspan x="22" y="134">One Windows and macOS app</tspan><tspan x="22" y="155">hosting NGA MIS, Task Mentor,</tspan><tspan x="22" y="176">Tendo and Tupo.</tspan></text>
+<rect x="22" y="196" width="91" height="24" rx="12" fill="none" stroke="#ffffff" stroke-opacity=".2"/><text x="67.5" y="212" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#d5dcea">TypeScript</text><rect x="119.0" y="196" width="70" height="24" rx="12" fill="none" stroke="#ffffff" stroke-opacity=".2"/><text x="154.2" y="212" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#d5dcea">Tauri 2</text>
+</svg>

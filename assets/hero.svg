@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 470" width="920" height="470" role="img" aria-label="Emmanuel Niyongabo, full-stack engineer in Kigali, Rwanda. Open to work.">
+<defs>
+<linearGradient id="flow" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="920" y2="0" spreadMethod="repeat">
+<stop offset="0" stop-color="#22e6c3"/><stop offset=".25" stop-color="#4d9bff"/><stop offset=".5" stop-color="#b07bff"/><stop offset=".75" stop-color="#ff5fc4"/><stop offset="1" stop-color="#22e6c3"/>
+<animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="920 0" dur="8s" repeatCount="indefinite"/>
+</linearGradient>
+<linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22e6c3"/><stop offset=".35" stop-color="#4d9bff"/><stop offset=".7" stop-color="#b07bff"/><stop offset="1" stop-color="#ff5fc4"/></linearGradient>
+<filter id="blur" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="70"/></filter>
+<clipPath id="card"><rect width="920" height="470" rx="24"/></clipPath>
+<style>
+.b{transform-box:fill-box;transform-origin:center}
+.b1{animation:d1 11s ease-in-out infinite}.b2{animation:d2 13s ease-in-out infinite}.b3{animation:d3 9s ease-in-out infinite}
+@keyframes d1{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(90px,40px) scale(1.2)}}
+@keyframes d2{0%,100%{transform:translate(0,0) scale(1.1)}50%{transform:translate(-110px,30px) scale(.9)}}
+@keyframes d3{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(40px,-60px) scale(1.25)}}
+
+.r{opacity:0;animation:role 15s infinite}
+@keyframes role{0%{opacity:0;transform:translateY(12px)}3%{opacity:1;transform:translateY(0)}17%{opacity:1;transform:translateY(0)}20%{opacity:0;transform:translateY(-12px)}100%{opacity:0}}
+.w1{animation:w 14s linear infinite}.w2{animation:w 22s linear infinite reverse}
+@keyframes w{from{transform:translateX(0)}to{transform:translateX(-920px)}}
+.bob{animation:bob 4s ease-in-out infinite}@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+</style>
+</defs>
+<g clip-path="url(#card)">
+<rect width="920" height="470" fill="#0a1024"/>
+<g filter="url(#blur)" opacity=".6">
+<circle class="b b1" cx="110" cy="70" r="170" fill="#22e6c3"/>
+<circle class="b b2" cx="830" cy="110" r="190" fill="#b07bff"/>
+<circle class="b b3" cx="470" cy="470" r="190" fill="#4d9bff"/>
+<circle class="b b1" cx="740" cy="400" r="100" fill="#ff5fc4"/>
+</g>
+<g class="bob">
+<circle cx="460" cy="76" r="42" fill="none" stroke="url(#ring)" stroke-width="4"><animateTransform attributeName="transform" type="rotate" from="0 460 76" to="360 460 76" dur="6s" repeatCount="indefinite"/></circle>
+<circle cx="460" cy="76" r="38" fill="#0a1024"/>
+<text x="460" y="87" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="700" font-size="30" fill="#f2f6ff" letter-spacing="-1">EN</text>
+</g>
+<rect x="306" y="140" width="308" height="34" rx="17" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".16"/>
+<circle cx="328" cy="157" r="4" fill="#22e6c3" opacity=".5"><animate attributeName="r" values="4;12" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".6;0" dur="2s" repeatCount="indefinite"/></circle><circle cx="328" cy="157" r="4" fill="#22e6c3"/>
+<text x="470" y="161.500" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" letter-spacing="1" fill="#f2f6ff">OPEN TO WORK · KIGALI, RWANDA</text>
+<text x="460" y="252" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="800" font-size="68" textLength="700" lengthAdjust="spacingAndGlyphs" fill="url(#flow)">Emmanuel Niyongabo</text>
+<text class="r" style="animation-delay:0s" x="460" y="304" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="20" fill="#22e6c3">&gt; Full-stack engineer</text><text class="r" style="animation-delay:3s" x="460" y="304" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="20" fill="#22e6c3">&gt; GovTech and EdTech builder</text><text class="r" style="animation-delay:6s" x="460" y="304" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="20" fill="#22e6c3">&gt; TypeScript, end to end</text><text class="r" style="animation-delay:9s" x="460" y="304" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="20" fill="#22e6c3">&gt; Shipping AI into real products</text><text class="r" style="animation-delay:12s" x="460" y="304" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="20" fill="#22e6c3">&gt; Gamer after midnight</text>
+<text text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" fill="#b7c1d4"><tspan x="460" y="346">I build the software Rwanda's schools and public institutions run on:</tspan><tspan x="460" y="371">exam systems, school monitoring, licensing portals. AI where it earns its place.</tspan></text>
+<path class="w2" d="M0 425 C153 399 307 451 460 425 C613 399 767 451 920 425 C1073 399 1227 451 1380 425 C1533 399 1687 451 1840 425 V470 H0 Z" fill="#4d9bff" opacity=".3"/>
+<path class="w1" d="M0 440 C153 420 307 460 460 440 C613 420 767 460 920 440 C1073 420 1227 460 1380 440 C1533 420 1687 460 1840 440 V470 H0 Z" fill="#22e6c3" opacity=".28"/>
+<path class="w2" d="M0 452 C153 438 307 466 460 452 C613 438 767 466 920 452 C1073 438 1227 466 1380 452 C1533 438 1687 466 1840 452 V470 H0 Z" fill="#ff5fc4" opacity=".3"/>
+</g>
+</svg>

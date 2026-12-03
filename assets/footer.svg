@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 270" width="920" height="270" role="img" aria-label="Let's build something. Email eniyongabo@rwandafda.gov.rw">
+<defs>
+<linearGradient id="flow" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="920" y2="0" spreadMethod="repeat">
+<stop offset="0" stop-color="#22e6c3"/><stop offset=".25" stop-color="#4d9bff"/><stop offset=".5" stop-color="#b07bff"/><stop offset=".75" stop-color="#ff5fc4"/><stop offset="1" stop-color="#22e6c3"/>
+<animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="920 0" dur="8s" repeatCount="indefinite"/>
+</linearGradient>
+<filter id="blur" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="70"/></filter>
+<clipPath id="card"><rect width="920" height="270" rx="24"/></clipPath>
+<style>
+.b{transform-box:fill-box;transform-origin:center}
+.b1{animation:d1 11s ease-in-out infinite}.b2{animation:d2 13s ease-in-out infinite}.b3{animation:d3 9s ease-in-out infinite}
+@keyframes d1{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(90px,40px) scale(1.2)}}
+@keyframes d2{0%,100%{transform:translate(0,0) scale(1.1)}50%{transform:translate(-110px,30px) scale(.9)}}
+@keyframes d3{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(40px,-60px) scale(1.25)}}
+
+.w1{animation:w 14s linear infinite}.w2{animation:w 22s linear infinite reverse}
+@keyframes w{from{transform:translateX(0)}to{transform:translateX(-920px)}}</style>
+</defs>
+<g clip-path="url(#card)">
+<rect width="920" height="270" fill="#0a1024"/>
+<g filter="url(#blur)" opacity=".6">
+<circle class="b b2" cx="90" cy="250" r="160" fill="#22e6c3"/>
+<circle class="b b1" cx="820" cy="240" r="170" fill="#ff5fc4"/>
+<circle class="b b3" cx="470" cy="20" r="140" fill="#b07bff"/>
+</g>
+<path class="w1" d="M0 22 C153 38 307 6 460 22 C613 38 767 6 920 22 C1073 38 1227 6 1380 22 C1533 38 1687 6 1840 22 V0 H0 Z" fill="#4d9bff" opacity=".3"/>
+<path class="w2" d="M0 14 C153 26 307 2 460 14 C613 26 767 2 920 14 C1073 26 1227 2 1380 14 C1533 26 1687 2 1840 14 V0 H0 Z" fill="#22e6c3" opacity=".28"/>
+<text x="460" y="128" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="800" font-size="58" textLength="600" lengthAdjust="spacingAndGlyphs" fill="url(#flow)">Let's build something.</text>
+<text x="460" y="166" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="16" fill="#b7c1d4">Got a system that needs building, or an idea that needs a developer? My inbox is open.</text>
+<rect x="300" y="190" width="320" height="44" rx="22" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".2"/>
+<text x="460" y="217.500" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" fill="#22e6c3">eniyongabo@rwandafda.gov.rw</text>
+</g>
+</svg>

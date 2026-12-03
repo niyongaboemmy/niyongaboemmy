@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 120" width="920" height="120" role="img" aria-label="Now building: Question Item Bank for the NESA Online Services Portal">
+<defs><linearGradient id="flow" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="920" y2="0" spreadMethod="repeat">
+<stop offset="0" stop-color="#22e6c3"/><stop offset=".25" stop-color="#4d9bff"/><stop offset=".5" stop-color="#b07bff"/><stop offset=".75" stop-color="#ff5fc4"/><stop offset="1" stop-color="#22e6c3"/>
+<animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="920 0" dur="5s" repeatCount="indefinite"/>
+</linearGradient></defs>
+<rect x="2" y="2" width="916" height="116" rx="20" fill="#070b14" stroke="url(#flow)" stroke-width="3"/>
+<circle cx="34" cy="35" r="4" fill="#22e6c3" opacity=".5"><animate attributeName="r" values="4;12" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".6;0" dur="2s" repeatCount="indefinite"/></circle><circle cx="34" cy="35" r="4" fill="#22e6c3"/>
+<text x="50" y="39.500" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" letter-spacing="1.2" fill="#22e6c3">NOW BUILDING</text>
+<text x="28" y="72" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="700" font-size="23" fill="#f2f6ff">Question Item Bank, NESA Online Services Portal</text>
+<text x="28" y="98" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" fill="#a9b4c8">Digitizing how Rwanda's national exam questions are written, reviewed and managed.</text>
+</svg>
